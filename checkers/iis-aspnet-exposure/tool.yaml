@@ -1,0 +1,10 @@
+name: iis-aspnet-exposure
+category: checkers
+version: 0.1.0
+language: powershell
+summary: Read-only screening of IIS and classic ASP.NET servers for NemesIIS (CVE-2026-142748) and iis2bleed (CVE-2026-145705).
+read_only: true
+permissions:
+  - "Local administrator on the inspected server (to read applicationHost.config and the site folders)"
+  - "PowerShell remoting rights when -ComputerName targets other servers"
+frameworks: []

@@ -19,6 +19,7 @@
 | :-- | :-- |
 | [`analyzers/`](analyzers) | Posture assessments that produce a report |
 | [`checkers/`](checkers) | Single-control verifiers |
+| [`detections/`](detections) | Hunting queries per threat (KQL, SPL) |
 | [`tools/`](tools) | Utilities |
 | [`mappings/`](mappings) | Control mappings between frameworks |
 | [`templates/`](templates) | Starting template for a new tool |
